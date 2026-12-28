@@ -4,6 +4,7 @@ def view_tasks(tasks):
         return
 
     print("\n===== YOUR TASKS =====")
+    print(f"Total tasks: {len(tasks)}")
 
     for i, task in enumerate(tasks, start=1):
         status = "Completed" if task["completed"] else "Pending"

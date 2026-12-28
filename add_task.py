@@ -1,7 +1,7 @@
 def add_task(tasks):
-    name = input("Enter task name: ")
+    name = input("Enter task name: ").strip()
 
-    if not name.strip():
+    if not name:
         print("Task name cannot be empty")
         return
 

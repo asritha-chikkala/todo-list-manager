@@ -1,4 +1,5 @@
 from add_task import add_task
+from view_task import view_tasks
 
 tasks = []
 
@@ -14,6 +15,9 @@ while True:
 
     if choice == "1":
         add_task(tasks)
+
+    elif choice == "2":
+        view_tasks(tasks)
 
     elif choice == "5":
         print("Exiting To-Do List Manager")

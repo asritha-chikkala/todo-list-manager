@@ -1,3 +1,5 @@
+from add_task import add_task
+
 tasks = []
 
 while True:
@@ -10,8 +12,12 @@ while True:
 
     choice = input("Enter your choice: ")
 
-    if choice == "5":
+    if choice == "1":
+        add_task(tasks)
+
+    elif choice == "5":
         print("Exiting To-Do List Manager")
         break
+
     else:
         print("Feature under development")
